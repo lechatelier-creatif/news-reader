@@ -41,10 +41,6 @@
           "feed": "https://www.numerama.com/feed/"
         },
         {
-          "name": "01net",
-          "feed": "https://www.01net.com/feed/"
-        },
-        {
           "name": "Les Numériques",
           "feed": "https://www.lesnumeriques.com/rss.xml"
         },
