@@ -132,10 +132,6 @@
         {
           "name": "ActuGaming",
           "feed": "https://www.actugaming.net/feed/"
-        },
-        {
-          "name": "Journal du Geek Jeux",
-          "feed": "https://www.journaldugeek.com/category/jeux-video/feed/"
         }
       ]
     }
