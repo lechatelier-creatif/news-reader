@@ -126,10 +126,6 @@
           "feed": "https://fr.ign.com/feed.xml"
         },
         {
-          "name": "Gameblog",
-          "feed": "https://www.gameblog.fr/feed"
-        },
-        {
           "name": "JV France",
           "feed": "https://www.jvfrance.com/feed"
         },
