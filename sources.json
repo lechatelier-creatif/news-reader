@@ -55,10 +55,6 @@
         {
           "name": "Presse-citron",
           "feed": "https://www.presse-citron.net/feed/"
-        },
-        {
-          "name": "Korben",
-          "feed": "https://korben.info/feed"
         }
       ]
     },
